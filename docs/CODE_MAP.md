@@ -25,8 +25,8 @@ Turns each review into a row of ones and zeros.
 | [`pieces()`](../src/sentiment/features.py#L8) | Lists the words and word pairs in a review | A pair such as "not good" can then have its own number | `Features.fit`, `Features.transform` |
 | [`class Features`](../src/sentiment/features.py#L16) | Remembers which pieces exist and gives each one a column | Training and test reviews must use the same columns | `downhill` in plots.py, `main` in evaluate.py, `try_settings` in evaluate.py |
 | [`.__init__()`](../src/sentiment/features.py#L17) | Sets whether to use pairs and how rare a piece may be | Lets the experiment compare both versions | runs when you create one |
-| [`.fit()`](../src/sentiment/features.py#L20) | Decides which pieces get a column | Pieces seen only once teach nothing | any code that has one |
-| [`.transform()`](../src/sentiment/features.py#L26) | Turns reviews into a sparse table | Most cells are zero, so only the ones are stored | any code that has one |
+| [`.fit()`](../src/sentiment/features.py#L20) | Decides which pieces get a column | Pieces seen only once teach nothing | `main` in evaluate.py, `try_settings` in evaluate.py, `downhill` in plots.py |
+| [`.transform()`](../src/sentiment/features.py#L26) | Turns reviews into a sparse table | Most cells are zero, so only the ones are stored | `main` in evaluate.py, `try_settings` in evaluate.py, `downhill` in plots.py |
 
 ## model.py
 
@@ -39,12 +39,12 @@ Logistic regression, and Naive Bayes for comparison.
 | [`largest_safe_step()`](../src/sentiment/model.py#L26) | Works out the longest step that cannot overshoot | Saves guessing the learning rate | `LogisticRegression.fit` |
 | [`class LogisticRegression`](../src/sentiment/model.py#L39) | Learns one number for every piece | The main model of this project | `downhill` in plots.py, `main` in evaluate.py, `try_settings` in evaluate.py |
 | [`.__init__()`](../src/sentiment/model.py#L40) | Sets the number of steps, the pull towards zero, and momentum | These are the settings you can change | runs when you create one |
-| [`.fit()`](../src/sentiment/model.py#L43) | Walks downhill, step by step | This is where the numbers are learned | any code that has one |
-| [`.probability()`](../src/sentiment/model.py#L61) | Gives the chance that each review is positive | Useful when you want to know how sure it is | `.predict()` |
-| [`.predict()`](../src/sentiment/model.py#L64) | Says "positive" when the chance is above one half | Accuracy is measured on these yes or no answers | any code that has one |
+| [`.fit()`](../src/sentiment/model.py#L43) | Walks downhill, step by step | This is where the numbers are learned | `main` in evaluate.py, `try_settings` in evaluate.py, `downhill` in plots.py |
+| [`.probability()`](../src/sentiment/model.py#L61) | Gives the chance that each review is positive | Useful when you want to know how sure it is | `.predict()`, `main` in evaluate.py |
+| [`.predict()`](../src/sentiment/model.py#L64) | Says "positive" when the chance is above one half | Accuracy is measured on these yes or no answers | `main` in evaluate.py, `try_settings` in evaluate.py |
 | [`class NaiveBayes`](../src/sentiment/model.py#L68) | The same kind of model, with numbers from counting | Shows how much the learning adds | `main` in evaluate.py |
-| [`.fit()`](../src/sentiment/model.py#L71) | Works out each number from word counts | No steps are needed, so it is instant | any code that has one |
-| [`.predict()`](../src/sentiment/model.py#L78) | Adds up the numbers of the words, and says "positive" when the total is above zero | Gives answers that can be compared directly with logistic regression | any code that has one |
+| [`.fit()`](../src/sentiment/model.py#L71) | Works out each number from word counts | No steps are needed, so it is instant | `main` in evaluate.py |
+| [`.predict()`](../src/sentiment/model.py#L78) | Adds up the numbers of the words, and says "positive" when the total is above zero | Gives answers that can be compared directly with logistic regression | `main` in evaluate.py |
 
 ## groups.py
 
