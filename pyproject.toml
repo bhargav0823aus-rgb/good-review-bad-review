@@ -1,0 +1,20 @@
+[project]
+name = "good-review-bad-review"
+version = "0.1.0"
+description = "Logistic regression with hand-written gradients, used to judge film reviews"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "pyarrow", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest", "scikit-learn"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
