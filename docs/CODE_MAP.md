@@ -1,4 +1,4 @@
-# Code map: Good Review, Bad Review
+# Code map: Sentiment Analysis Using Logistic Regression
 
 Every file, class, method and function in this project: what it does, and why it is there.
 

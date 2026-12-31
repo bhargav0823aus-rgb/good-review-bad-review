@@ -1,5 +1,5 @@
 [project]
-name = "good-review-bad-review"
+name = "sentiment-analysis-using-logistic-regression"
 version = "0.1.0"
 description = "Logistic regression with hand-written gradients, used to judge film reviews"
 requires-python = ">=3.10"

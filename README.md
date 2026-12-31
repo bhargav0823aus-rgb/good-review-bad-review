@@ -1,4 +1,4 @@
-# Good Review, Bad Review
+# Sentiment Analysis Using Logistic Regression
 
 Is this film review positive or negative? **Logistic regression** answers by giving every word a number: *wonderful* is +2.2, *dull* is −2.2. Add up the numbers in a review, and the total tells you which way it leans.
 
@@ -144,7 +144,7 @@ With 100 examples, both are hardly better than guessing. Each step to ten times 
 
 It also gave almost 100% to a real review saying that a film is "anything but fun". It sees *fun* and has no idea that *anything but* turns it around.
 
-That is the limit of adding up words. **Meaning depends on order**, and a sum has no order. Pairs help a little, but the next step is a model that reads words in sequence, which I build in [networks-with-memory](https://github.com/bhargav0823aus-rgb/networks-with-memory).
+That is the limit of adding up words. **Meaning depends on order**, and a sum has no order. Pairs help a little, but the next step is a model that reads words in sequence, which I build in [rnn-gru-and-lstm-from-scratch](https://github.com/bhargav0823aus-rgb/rnn-gru-and-lstm-from-scratch).
 
 ## Code map
 
