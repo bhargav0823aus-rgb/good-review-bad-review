@@ -42,10 +42,10 @@ Logistic regression, and Naive Bayes for comparison.
 | [`.__init__()`](../src/sentiment/model.py#L40) | Sets the number of steps, the pull towards zero, and momentum | These are the settings you can change | runs when you create one |
 | [`.fit()`](../src/sentiment/model.py#L43) | Walks downhill, step by step | This is where the numbers are learned | any code that has one |
 | [`.probability()`](../src/sentiment/model.py#L61) | Gives the chance that each review is positive | Useful when you want to know how sure it is | `.predict()` |
-| [`.predict()`](../src/sentiment/model.py#L64) | Says yes or no for each review | Used for scoring | any code that has one |
+| [`.predict()`](../src/sentiment/model.py#L64) | Says "positive" when the chance is above one half | Accuracy is measured on these yes or no answers | any code that has one |
 | [`class NaiveBayes`](../src/sentiment/model.py#L68) | The same kind of model, with numbers from counting | Shows how much the learning adds | `main` in evaluate.py |
 | [`.fit()`](../src/sentiment/model.py#L71) | Works out each number from word counts | No steps are needed, so it is instant | any code that has one |
-| [`.predict()`](../src/sentiment/model.py#L78) | Says yes or no for each review | Used for scoring | any code that has one |
+| [`.predict()`](../src/sentiment/model.py#L78) | Adds up the numbers of the words, and says "positive" when the total is above zero | Gives answers that can be compared directly with logistic regression | any code that has one |
 
 ## groups.py
 
