@@ -90,6 +90,12 @@ It also gave almost 100% to a real review saying that a film is "anything but fu
 
 That is the limit of adding up words. **Meaning depends on order**, and a sum has no order. Pairs help a little, but the next step is a model that reads words in sequence, which I build in [networks-with-memory](https://github.com/bhargav0823aus-rgb/networks-with-memory).
 
+## Code map
+
+![Every file and function](docs/code-map.png)
+
+Each box is a file. Orange boxes are the ones you run, and arrows show which file uses which. **[Read the full guide](docs/CODE_MAP.md)** for what each of the 24 functions, classes and methods does, why it is there, and what uses it.
+
 ## Run it
 
 ```bash
