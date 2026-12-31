@@ -1,9 +1,5 @@
 # Good Review, Bad Review
 
-<!-- series -->
-*Project 7 of 20 in my NLP from scratch series. Previous: [Is This Spam?](https://github.com/bhargav0823aus-rgb/is-this-spam) · next: [Name That Word Type](https://github.com/bhargav0823aus-rgb/name-that-word-type)*
-<!-- /series -->
-
 Is this film review positive or negative? **Logistic regression** answers by giving every word a number: *wonderful* is +2.2, *dull* is −2.2. Add up the numbers in a review, and the total tells you which way it leans.
 
 The interesting part is where the numbers come from. Nobody types them in. The program starts with all zeros and learns them, using gradients worked out by hand and no machine learning library.
@@ -113,44 +109,3 @@ python -m sentiment.plots
 ## Credits
 
 - Socher et al., *Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank* (2013), for the data, using the [SST-2](https://huggingface.co/datasets/stanfordnlp/sst2) version
-
-<!-- series -->
-## The whole series
-
-<details>
-<summary>All 20 projects</summary>
-
-**Text basics**
-
-1. [Cleaning Messy Text](https://github.com/bhargav0823aus-rgb/cleaning-messy-text): tokeniser, sentence splitter, stemmer
-2. [Three Ways to Split Words](https://github.com/bhargav0823aus-rgb/three-ways-to-split-words): BPE, WordPiece, Unigram
-3. [Build a Search Engine](https://github.com/bhargav0823aus-rgb/build-a-search-engine): inverted index, TF-IDF, BM25
-4. [Fix My Spelling](https://github.com/bhargav0823aus-rgb/fix-my-spelling): edit distance, noisy channel
-5. [Predict the Next Word](https://github.com/bhargav0823aus-rgb/predict-the-next-word): n-grams, Kneser-Ney
-
-**Classic machine learning**
-
-6. [Is This Spam?](https://github.com/bhargav0823aus-rgb/is-this-spam): Naive Bayes
-7. **Good Review, Bad Review**: logistic regression (you are here)
-8. [Name That Word Type](https://github.com/bhargav0823aus-rgb/name-that-word-type): hidden Markov model, Viterbi
-9. [Find the Names](https://github.com/bhargav0823aus-rgb/find-the-names): conditional random field
-10. [How Sentences Fit Together](https://github.com/bhargav0823aus-rgb/how-sentences-fit-together): dependency parser
-11. [What Is This About?](https://github.com/bhargav0823aus-rgb/what-is-this-about): LDA topic model
-12. [The Short Version](https://github.com/bhargav0823aus-rgb/the-short-version): TextRank, ROUGE
-
-**Neural networks**
-
-13. [Tiny Autograd](https://github.com/bhargav0823aus-rgb/tiny-autograd): automatic differentiation
-14. [Networks With Memory](https://github.com/bhargav0823aus-rgb/networks-with-memory): RNN, GRU, LSTM
-15. [Reading With Filters](https://github.com/bhargav0823aus-rgb/reading-with-filters): convolutional network
-16. [Translate With Attention](https://github.com/bhargav0823aus-rgb/translate-with-attention): seq2seq with attention, BLEU
-
-**Modern language models**
-
-17. [BERT in Miniature](https://github.com/bhargav0823aus-rgb/bert-in-miniature): masked language model
-18. [Fine-Tune With Less](https://github.com/bhargav0823aus-rgb/fine-tune-with-less): LoRA
-19. [Choosing the Next Word](https://github.com/bhargav0823aus-rgb/choosing-the-next-word): beam search, top-p, speculative decoding
-20. [Teach by Preference](https://github.com/bhargav0823aus-rgb/teach-by-preference): DPO
-
-</details>
-<!-- /series -->
